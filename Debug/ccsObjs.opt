@@ -1,0 +1,8 @@
+"./msp430fr59xx_1.obj"
+"./jv_bt+packet_lib/crc.obj"
+"./jv_bt+packet_lib/jv_bt+bsc.obj"
+"./jv_bt+packet_lib/jv_bt+packet.obj"
+"../lnk_msp430fr5969.cmd"
+-llibmpu_init.a
+-llibmath.a
+-llibc.a

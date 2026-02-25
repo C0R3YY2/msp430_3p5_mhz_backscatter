@@ -1,0 +1,22 @@
+[
+   {
+      "directory" : "C:/Users/corey/workspace_ccstheia/msp430fr59xx_1.c/Debug",
+      "command"   : "clang++ -I\"C:/ti/ccs2040/ccs/ccs_base/msp430/include\" -I\"C:/Users/corey/workspace_ccstheia/msp430fr59xx_1.c\" -I\"C:/ti/ccs2040/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -I\"C:/ti/msp430ware_3_80_14_01/driverlib/driverlib/MSP430FR5xx_6xx/inc\" -I\"C:/ti/msp430ware_3_80_14_01/driverlib/driverlib/MSP430FR5xx_6xx\" -D__MSP430FR5969__ -D_MPU_ENABLE -xc",
+      "file"      : "C:/Users/corey/workspace_ccstheia/msp430fr59xx_1.c/msp430fr59xx_1.c"
+   },
+   {
+      "directory" : "C:/Users/corey/workspace_ccstheia/msp430fr59xx_1.c/Debug",
+      "command"   : "clang++ -I\"C:/ti/ccs2040/ccs/ccs_base/msp430/include\" -I\"C:/Users/corey/workspace_ccstheia/msp430fr59xx_1.c\" -I\"C:/ti/ccs2040/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -I\"C:/ti/msp430ware_3_80_14_01/driverlib/driverlib/MSP430FR5xx_6xx/inc\" -I\"C:/ti/msp430ware_3_80_14_01/driverlib/driverlib/MSP430FR5xx_6xx\" -D__MSP430FR5969__ -D_MPU_ENABLE -xc",
+      "file"      : "C:/Users/corey/workspace_ccstheia/msp430fr59xx_1.c/jv_bt+packet_lib/crc.c"
+   },
+   {
+      "directory" : "C:/Users/corey/workspace_ccstheia/msp430fr59xx_1.c/Debug",
+      "command"   : "clang++ -I\"C:/ti/ccs2040/ccs/ccs_base/msp430/include\" -I\"C:/Users/corey/workspace_ccstheia/msp430fr59xx_1.c\" -I\"C:/ti/ccs2040/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -I\"C:/ti/msp430ware_3_80_14_01/driverlib/driverlib/MSP430FR5xx_6xx/inc\" -I\"C:/ti/msp430ware_3_80_14_01/driverlib/driverlib/MSP430FR5xx_6xx\" -D__MSP430FR5969__ -D_MPU_ENABLE -xc",
+      "file"      : "C:/Users/corey/workspace_ccstheia/msp430fr59xx_1.c/jv_bt+packet_lib/jv_bt+bsc.c"
+   },
+   {
+      "directory" : "C:/Users/corey/workspace_ccstheia/msp430fr59xx_1.c/Debug",
+      "command"   : "clang++ -I\"C:/ti/ccs2040/ccs/ccs_base/msp430/include\" -I\"C:/Users/corey/workspace_ccstheia/msp430fr59xx_1.c\" -I\"C:/ti/ccs2040/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -I\"C:/ti/msp430ware_3_80_14_01/driverlib/driverlib/MSP430FR5xx_6xx/inc\" -I\"C:/ti/msp430ware_3_80_14_01/driverlib/driverlib/MSP430FR5xx_6xx\" -D__MSP430FR5969__ -D_MPU_ENABLE -xc",
+      "file"      : "C:/Users/corey/workspace_ccstheia/msp430fr59xx_1.c/jv_bt+packet_lib/jv_bt+packet.c"
+   }
+]
